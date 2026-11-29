@@ -5,7 +5,7 @@
 # Refresh the Apify cache with: python3 build_kb.py --fetch-apify
 import json, re, html, pathlib, sys, urllib.request
 _ROOT = pathlib.Path(__file__).parent if "__file__" in globals() else pathlib.Path(".")
-CONTACT = "info@cygnixlabs.com"
+CONTACT = "sales@cygnixlabs.com"
 APIFY_CACHE = _ROOT / "feed/apify-actors.json"
 
 def _fetch_apify(slugs):

@@ -60,7 +60,7 @@ Questions run in order in one session, so context carries over (Q3 sets the agen
 > For online stores we get product and category pages indexed, keep redirects clean and catch drops early. Before or after a site move, a Fix Sprint ($299) fixes the top issues and rechecks them.Try it: Indexing Fix Planner → · Redirect Checker → · Content Decay Audit →See audits and Fix Sprint →Get a free site checkBook a free 15-min consultation
 
 **12. Are you a real person?**
-> I'm an automated assistant, not a person. My answers come from our real tool catalogue, prices and FAQ. To reach the Cygnix team, book a free 15-minute consultation, email info@cygnixlabs.com, or send this conversation and a person replies by email.Book a free 15-min consultationSend this conversation to the teamEmail info@cygnixlabs.com
+> I'm an automated assistant, not a person. My answers come from our real tool catalogue, prices and FAQ. To reach the Cygnix team, book a free 15-minute consultation, email sales@cygnixlabs.com, or send this conversation and a person replies by email.Book a free 15-min consultationSend this conversation to the teamEmail sales@cygnixlabs.com
 
 **13. redirct chekcer**
 > Redirect Checker traces every hop and flags chains, loops, 404s and soft 404s, and it checks your old-to-new redirect map after a migration. If you'd rather we fix it, the Fix Sprint ($299) covers the top issues with a recheck.Try it: Redirect Checker →Book: Fix Sprint — $299Book a free 15-min consultationAlso: Keyword Cannibalization Checker for Goog…Also: Internal Links Checker
@@ -69,11 +69,11 @@ Questions run in order in one session, so context carries over (Q3 sets the agen
 > YouTube Channel Analyzer: Analytics & Competitor Analysis (Apify actor). YouTube channel analyzer for creators and marketers: subscribers, views, upload cadence, best upload day and hour, outlier videos vs channel median, winning title patterns and topics, engagement rate, Shorts vs long-form, competitor comparison and recommendations.Who it's for: YouTube creators and marketers.Use it to: YouTube competitor analysis
 
 **15. Do you sell pizza?**
-> I'm not sure I understood that. Is your question about Google visibility, AI answers (ChatGPT, Perplexity), social media, or prices? These might be close:My pages are not indexedChatGPT and AI answers don't mention mePackages and pricingOr talk to a person: book a free 15-minute consultation, or email info@cygnixlabs.com.Book a free 15-min consultationEmail info@cygnixlabs.comSend this conversation to the team
+> I'm not sure I understood that. Is your question about Google visibility, AI answers (ChatGPT, Perplexity), social media, or prices? These might be close:My pages are not indexedChatGPT and AI answers don't mention mePackages and pricingOr talk to a person: book a free 15-minute consultation, or email sales@cygnixlabs.com.Book a free 15-min consultationEmail sales@cygnixlabs.comSend this conversation to the team
 
 ## How it works
 
 - Knowledge base: `assets/kb.json`, built by `build_kb.py` (run from `build.py`) from `feed/cygnix-listings.json`, `feed/apify-actors.json` (public Apify store data), the packages in `build.py` and the FAQs in both templates. 17 actors, 69 skills + 1 bundle, 8 packages, FAQs and ~30 curated topics.
 - Matching: client-side keyword + synonym scoring with IDF weights, light stemming and typo tolerance (one edit or a swapped pair). No paid API, no server.
-- Low confidence or unknown words: asks a clarifying question, shows up to 3 suggestions, and offers a free 15-min consultation, email to info@cygnixlabs.com, or sending the chat to the team.
+- Low confidence or unknown words: asks a clarifying question, shows up to 3 suggestions, and offers a free 15-min consultation, email to sales@cygnixlabs.com, or sending the chat to the team.
 - Session memory: sessionStorage keeps the conversation, the visitor type (agency, local business, store, creator) and the last topic, so follow-ups like "How much?" work.

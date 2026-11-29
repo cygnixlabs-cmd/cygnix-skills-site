@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).parent
 SITE = "https://skills.cygnixlabs.com"
 FEED_URL = "https://raw.githubusercontent.com/cygnixlabs-cmd/cygnix-seo-skills/main/feed/cygnix-listings.json"
 EXCLUDE = {"cygnix-instagram-export-cleaner", "cygnix-storefront-release-proof"}
-EMAIL = "info@cygnixlabs.com"   # the only public contact address
+EMAIL = "sales@cygnixlabs.com"   # the only public contact address
 PHONE = "+965 5178 5758"
 TEL = "+96551785758"
 
@@ -42,7 +42,7 @@ org = {"@type": "Organization", "@id": SITE + "/#org", "name": "Cygnix Labs", "u
        "sameAs": ["https://x.com/Cygnixlabs", "https://www.linkedin.com/company/cygnix-labs", "https://www.instagram.com/cygnix.labs/",
                   "https://apify.com/cygnix_labs", "https://agensi.io/creators/cygnix-labs", "https://cygnixlabs.gumroad.com/",
                   "https://github.com/cygnixlabs-cmd"],
-       "telephone": TEL, "address": {"@type": "PostalAddress", "streetAddress": "Floor 1, Office 48, Al Rehab Complex, Tunisia Street", "addressLocality": "Hawalli", "addressCountry": "KW"},
+       "telephone": TEL, "address": {"@type": "PostalAddress", "streetAddress": "Al Rehab Complex, Floor 1, Office 48, Tunisia Street", "addressLocality": "Hawalli", "addressCountry": "KW"},
        "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "telephone": TEL, "availableLanguage": ["English"]}}
 AREAS_SERVED = [{"@type": "Country", "name": c} for c in ["Kuwait", "Saudi Arabia", "United Arab Emirates", "Qatar", "Bahrain", "Oman", "United Kingdom", "United States", "Canada", "Australia"]]
 org["description"] = "Cygnix Labs is a done-for-you SEO and AEO (AI search) team. We fix websites that customers can't find on Google, Google Maps or in AI answers such as ChatGPT: free audit, a ranked Fix Queue, and every fix QA-checked."
