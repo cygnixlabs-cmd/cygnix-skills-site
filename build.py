@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).parent
 SITE = "https://skills.cygnixlabs.com"
 FEED_URL = "https://raw.githubusercontent.com/cygnixlabs-cmd/cygnix-seo-skills/main/feed/cygnix-listings.json"
 EXCLUDE = {"cygnix-instagram-export-cleaner", "cygnix-storefront-release-proof"}
-EMAIL = "info@cygnixlabs.com"   # the only public contact address
+EMAIL = "sales@cygnixlabs.com"   # the only public contact address
 PHONE = "+965 5178 5758"
 TEL = "+96551785758"
 
