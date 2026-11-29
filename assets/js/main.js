@@ -1,8 +1,8 @@
 (function(){
 'use strict';
-var CONTACT_EMAIL='info@cygnixlabs.com';
-/* Form backend: Formgong (free, emails each submission to info@). Paste the public fk_ access key below.
-   While it is empty, the forms open the visitor's email app with the message addressed to info@ (no backend needed). */
+var CONTACT_EMAIL='sales@cygnixlabs.com';
+/* Form backend: Formgong (free). The existing account/key was created with the old info@ address, so submissions still arrive there until the owner changes Formgong delivery to sales@. Paste the public fk_ access key below.
+   While it is empty, the forms open the visitor's email app with the message addressed to sales@ (no backend needed). */
 var FORM_KEY='fk_GzPB9Nzex3utDEBEsiDevwgv';
 var FORM_ENDPOINT='https://formgong.com/submit';
 var FEED_LOCAL='feed/cygnix-listings.json';
@@ -69,7 +69,7 @@ if(form){form.addEventListener('submit',function(e){e.preventDefault();var st=fo
  var fd=new FormData(form),d={};fd.forEach(function(v,k){d[k]=v;});d._subject='Cygnix site: '+(d.package||'enquiry')+' — '+(d.name||'');d._replyto=d.email;
  st.className='status';st.textContent='Sending…';var btn=form.querySelector('button[type=submit]');btn.disabled=true;
  send(d).then(function(j){st.className='status ok';if(j&&j.mailto){st.innerHTML='Your email app should open with this message addressed to <a href="mailto:'+CONTACT_EMAIL+'">'+CONTACT_EMAIL+'</a>. Press Send there and we reply within 1–2 business days.';return;}st.textContent='Thanks! Your message reached the Cygnix team. We reply by email, usually within 1–2 business days'+(/\$/.test(d.package||'')?', with the scope and an invoice.':'.');form.reset();})
- .catch(function(){st.className='status err';st.innerHTML='Could not send right now. Please email <a href="mailto:info@cygnixlabs.com">info@cygnixlabs.com</a> or call <a href="tel:+96551785758">+965 5178 5758</a>.';})
+ .catch(function(){st.className='status err';st.innerHTML='Could not send right now. Please email <a href="mailto:sales@cygnixlabs.com">sales@cygnixlabs.com</a> or call <a href="tel:+96551785758">+965 5178 5758</a>.';})
  .then(function(){btn.disabled=false;});});}
 
 /* ---------- Talk to us: conversational assistant (assets/js/chat.js) + page explainer (assets/js/explain.js) ---------- */
