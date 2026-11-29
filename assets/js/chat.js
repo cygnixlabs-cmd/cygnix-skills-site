@@ -4,7 +4,7 @@
 (function(){
 'use strict';
 var chat=document.getElementById('chat');if(!chat||chat.dataset.assist)return;chat.dataset.assist='1';
-var CF=window.CygForm||{};var CONTACT=CF.contact||'info@cygnixlabs.com';
+var CF=window.CygForm||{};var CONTACT=CF.contact||'sales@cygnixlabs.com';
 var body=chat.querySelector('.chat-b'),fm=chat.querySelector('.chat-f'),input=fm&&fm.querySelector('input'),fab=document.getElementById('chat-fab');
 var V=(document.currentScript&&(document.currentScript.src.split('v=')[1]||''))||'';
 var KEY='cyg-chat-v2';

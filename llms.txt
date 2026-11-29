@@ -13,7 +13,7 @@
 
 Service levels (scope only): Foundation (one site, one location), Growth (several locations or a small store, more monthly fixes, monthly AI-answer checks), Authority (multi-location or large catalogues, competitor AI-answer tracking, authority work). Who we help: agencies (white-label), clinics and dental, salons and spas, cleaning and home services, online stores, restaurants, and Kuwait and Saudi businesses.
 
-Free audit: info@cygnixlabs.com or https://skills.cygnixlabs.com/#contact · Phone: +965 5178 5758 · Problems we solve: https://skills.cygnixlabs.com/problems.html · Pricing: https://skills.cygnixlabs.com/pricing.html · Book a free 15-min consultation: https://skills.cygnixlabs.com/?package=consultation#contact
+Free audit: sales@cygnixlabs.com or https://skills.cygnixlabs.com/#contact · Phone: +965 5178 5758 · Problems we solve: https://skills.cygnixlabs.com/problems.html · Pricing: https://skills.cygnixlabs.com/pricing.html · Book a free 15-min consultation: https://skills.cygnixlabs.com/?package=consultation#contact
 
 ## Packages and pricing
 
@@ -30,7 +30,7 @@ Full pricing: https://skills.cygnixlabs.com/pricing.html. There is no card check
 
 ## Problems we solve (plain-language guides)
 
-- [Problems we solve (hub)](https://skills.cygnixlabs.com/problems.html): every problem below, explained from zero for business owners. Free first audit: info@cygnixlabs.com.
+- [Problems we solve (hub)](https://skills.cygnixlabs.com/problems.html): every problem below, explained from zero for business owners. Free first audit: sales@cygnixlabs.com.
 - [Not in ChatGPT or AI answers](https://skills.cygnixlabs.com/not-showing-in-chatgpt-ai-answers.html): When people ask ChatGPT, Gemini or Perplexity for a business like yours, does your name come up? Why AI tools skip some businesses, how to check, and how we fix it.
 - [Google isn't indexing my pages](https://skills.cygnixlabs.com/google-not-indexing-my-pages.html): Pages live but not on Google? "Crawled - currently not indexed" or "Discovered - not indexed" explained in plain words, how to check, and how we fix it.
 - [Clinic or dental not on Google Maps](https://skills.cygnixlabs.com/clinic-dental-not-on-google-maps.html): Patients search "dentist near me" and find someone else? Why clinics drop out of Google Maps and AI answers, how to check, and how we fix it safely.
