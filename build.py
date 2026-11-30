@@ -173,14 +173,20 @@ L = ["# Cygnix Labs", "", "> Cygnix Labs is a done-for-you SEO and AEO (answer e
      f"- [{p['short']}]({SITE}/{p['slug']}.html): {p['desc']}" for p in PROBLEMS] + [
      "", "## Apify actors (run in the cloud, pay per use)", "", "- [Business Search & AI Visibility Audit](https://apify.com/cygnix_labs/business-search-ai-visibility-audit): local SEO + AI search audit per business site: NAP and opening-hours consistency (site, schema, Google Business Profile, directories), AI crawler access and indexing, P0-P3 findings with fixes. Price: $0.04 per site."] + [f"- [{i['title']}]({i['url']}): {i.get('short_description','')} Price: {i.get('price','')}." for i in actors] + [
      "", "## Agensi skills for AI agents", ""] + [f"- [{i['title']}]({i['url']}): {i.get('short_description','')} Price: {i.get('price','')}." for i in skills] + [
-     "", "## Optional", "", "- [Pricing and packages](" + PRICING + ")", "- [Problems we solve](" + SITE + "/problems.html)", "- [Listings feed (JSON)](" + SITE + "/feed/cygnix-listings.json)", ""]
+     "", "## Optional", "", "- [Pricing and packages](" + PRICING + ")", "- [Partner programme](" + SITE + "/partner.html): 30% lifetime referral commission on paid Cygnix SEO MCP plans, and white-label SEO + AEO resale at 30% off list.", "- [Problems we solve](" + SITE + "/problems.html)", "- [Listings feed (JSON)](" + SITE + "/feed/cygnix-listings.json)", ""]
 (ROOT / "llms.txt").write_text("\n".join(L))
+# Keep existing lastmods. A full rebuild should not stamp today's date on unchanged pages.
+# New URLs (not yet in sitemap.xml) get today.
+_prev = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", (ROOT / "sitemap.xml").read_text())) if (ROOT / "sitemap.xml").exists() else {}
+def lastmod(url):
+    return now if url not in _prev else _prev[url]
 (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    f'<url><loc>{SITE}/</loc><lastmod>{now}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n'
-    f'<url><loc>{PRICING}</loc><lastmod>{now}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>\n'
-    f'<url><loc>{SITE}/problems.html</loc><lastmod>{now}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>\n'
-    + "".join(f'<url><loc>{SITE}/{p["slug"]}.html</loc><lastmod>{now}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n' for p in PROBLEMS) +
-    f'<url><loc>{SITE}/llms.txt</loc><lastmod>{now}</lastmod></url>\n</urlset>\n')
+    f'<url><loc>{SITE}/</loc><lastmod>{lastmod(SITE + "/")}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n'
+    f'<url><loc>{PRICING}</loc><lastmod>{lastmod(PRICING)}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>\n'
+    f'<url><loc>{SITE}/partner.html</loc><lastmod>{lastmod(SITE + "/partner.html")}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n'
+    f'<url><loc>{SITE}/problems.html</loc><lastmod>{lastmod(SITE + "/problems.html")}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>\n'
+    + "".join(f'<url><loc>{SITE}/{p["slug"]}.html</loc><lastmod>{lastmod(SITE + "/" + p["slug"] + ".html")}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n' for p in PROBLEMS) +
+    f'<url><loc>{SITE}/llms.txt</loc><lastmod>{lastmod(SITE + "/llms.txt")}</lastmod></url>\n</urlset>\n')
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\n# AI crawlers welcome\nUser-agent: GPTBot\nAllow: /\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: ChatGPT-User\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 print(f"built: {len(actors)} actors, {len(skills)} skills, {len(faqs)} faqs")
 exec((ROOT / "build_problems.py").read_text())  # problems.html hub + one page per problem
