@@ -145,5 +145,6 @@ Full pricing: https://skills.cygnixlabs.com/pricing.html. There is no card check
 ## Optional
 
 - [Pricing and packages](https://skills.cygnixlabs.com/pricing.html)
+- [Partner programme](https://skills.cygnixlabs.com/partner.html): 30% lifetime referral commission on paid Cygnix SEO MCP plans, and white-label SEO + AEO resale at 30% off list.
 - [Problems we solve](https://skills.cygnixlabs.com/problems.html)
 - [Listings feed (JSON)](https://skills.cygnixlabs.com/feed/cygnix-listings.json)
