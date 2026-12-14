@@ -117,7 +117,7 @@ for i in skills:
     # Google merchant listings need a price > 0, so free skills are marked up as CreativeWork (free offer), not Product.
     kind = "CreativeWork" if pr == "0" else "Product"
     x = {"@type": kind, "name": i["title"], "url": i["url"], "image": PRODUCT_IMAGE, "description": i.get("short_description", "")}
-    if kind == "Product": x.update({"category": i.get("category", ""), "brand": {"@type": "Brand", "name": "Cygnix Labs"}  # GSC 21 Nov: Merchant listings want a Brand object here, not Organization})
+    if kind == "Product": x.update({"category": i.get("category", ""), "brand": {"@type": "Brand", "name": "Cygnix Labs"}})  # GSC 21 Nov: Merchant listings want a Brand object here, not Organization
     else: x.update({"genre": i.get("category", ""), "publisher": {"@id": SITE + "/#org"}, "isAccessibleForFree": True})
     x["offers"] = o
     prods.append(x)
@@ -168,7 +168,7 @@ L = ["# Cygnix Labs", "", "> Cygnix Labs is a done-for-you SEO and AEO (answer e
      "## How the service works", "", "1. Free first audit: real tool runs on the client's live pages, no passwords.", "2. Fix Queue: up to 15 priorities, ranked P0 (urgent) to P3, each with evidence and the fix.", "3. Client approval for anything customers read (copy, prices, hours); medical/legal claims need owner or clinician approval.", "4. Specialist fixes, with access granted by invite and least privilege.", "5. Independent QA check of every fix on the live site; nothing is reported as fixed before QA.", "6. Plain-English weekly or monthly reports. No ranking or AI-answer guarantees.", "",
      "Service levels (scope only): Foundation (one site, one location), Growth (several locations or a small store, more monthly fixes, monthly AI-answer checks), Authority (multi-location or large catalogues, competitor AI-answer tracking, authority work). Who we help: agencies (white-label), clinics and dental, salons and spas, cleaning and home services, online stores, restaurants, and Kuwait and Saudi businesses.", "",
      f"Free audit: {EMAIL} or {SITE}/#contact · Phone: {PHONE} · Problems we solve: {SITE}/problems.html · Pricing: {PRICING} · Book a free 15-min consultation: {SITE}/?package=consultation#contact", "",
-     "## Packages and pricing", "", f"Full pricing: {PRICING}. {PAY_NOTE}", ""] + [f"- {n}: ${p}{'/month' if u else ' one-time'}. {d}" for _, n, p, d, u, _a in packs] + [
+     "## Packages and pricing", "", f"Full pricing: {PRICING}. {PAY_NOTE}", ""] + [f"- [{n}]({PRICING}#{_a}): ${p}{'/month' if u else ' one-time'}. {d}" for _, n, p, d, u, _a in packs] + [
      "", "## Problems we solve (plain-language guides)", "", f"- [Problems we solve (hub)]({SITE}/problems.html): every problem below, explained from zero for business owners. Free first audit: {EMAIL}."] + [
      f"- [{p['short']}]({SITE}/{p['slug']}.html): {p['desc']}" for p in PROBLEMS] + [
      "", "## Apify actors (run in the cloud, pay per use)", "", "- [Business Search & AI Visibility Audit](https://apify.com/cygnix_labs/business-search-ai-visibility-audit): local SEO + AI search audit per business site: NAP and opening-hours consistency (site, schema, Google Business Profile, directories), AI crawler access and indexing, P0-P3 findings with fixes. Price: $0.04 per site."] + [f"- [{i['title']}]({i['url']}): {i.get('short_description','')} Price: {i.get('price','')}." for i in actors] + [
