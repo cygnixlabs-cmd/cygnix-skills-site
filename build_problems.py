@@ -188,8 +188,8 @@ hub_page = {"@type": "CollectionPage", "@id": HUB + "#page", "url": HUB, "name":
 hub_svc = {"@type": "Service", "@id": HUB + "#service", "name": "SEO and AEO problem fixing", "provider": {"@id": SITE + "/#org"}, "serviceType": "SEO and AEO (AI search) audit and fixes",
            "areaServed": [{"@type": "Country", "name": c} for c in AREAS], "url": HUB, "offers": _free_offer(HUB)}
 hub_faq = {"@type": "FAQPage", "@id": HUB + "#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in hub_faqs]}
-hub_desc = "Not on Google, missing from ChatGPT answers, traffic drop, broken redirects, clinic or salon not on Google Maps: the website problems we fix, each explained from zero."
-hub = (_head("Problems we solve: website, Google and AI search problems explained | Cygnix Labs", hub_desc, HUB, "Problems we solve | Cygnix Labs", hub_desc, ld([org, website, hub_page, hub_svc, hub_faq])) + _header("problems.html") + f'''
+hub_desc = "Not on Google, missing from ChatGPT answers, traffic drop, broken redirects, clinic or salon not on Google Maps: the website problems we fix."
+hub = (_head("Problems we solve, in plain words | Cygnix Labs", hub_desc, HUB, "Problems we solve | Cygnix Labs", hub_desc, ld([org, website, hub_page, hub_svc, hub_faq])) + _header("problems.html") + f'''
 <main id="main">
 <section class="phero" id="top" aria-label="Problems we solve"><div class="wrap">
  <div>

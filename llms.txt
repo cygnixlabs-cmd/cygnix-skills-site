@@ -19,14 +19,14 @@ Free audit: sales@cygnixlabs.com or https://skills.cygnixlabs.com/#contact · Ph
 
 Full pricing: https://skills.cygnixlabs.com/pricing.html. There is no card checkout on this site. Book a package, we confirm the scope by email, and we send an invoice. The payment options are listed on the invoice.
 
-- White-label AI visibility audit: $99 one-time. SEO + AEO (AI visibility) audit of one client site, delivered under the agency's brand with a prioritised fix list.
-- White-label AI visibility audit, pack of 4: $299 one-time. Four white-label SEO + AEO audits for four client sites ($74.75 each), one invoice.
-- Monitor: $29/month. Monthly SEO + AEO audit, indexing and redirect checks, report by email.
-- Growth: $59/month. Monitor plus a monthly prioritised fix plan, content decay and cannibalization checks, 2 briefs a month.
-- Agency: $99/month. 5 client sites with white-label reports and all Monitor + Growth checks.
-- Quick Audit: $79 one-time. Key pages of one site: indexing, meta, schema, AI readiness and a fix list.
-- Full Audit: $199 one-time. Whole-site SEO + AEO audit with redirects, internal links, backlinks and content decay.
-- Fix Sprint: $299 one-time. We fix the top issues from your audit, recheck and resubmit the pages to Google.
+- [White-label AI visibility audit](https://skills.cygnixlabs.com/pricing.html#agencies): $99 one-time. SEO + AEO (AI visibility) audit of one client site, delivered under the agency's brand with a prioritised fix list.
+- [White-label AI visibility audit, pack of 4](https://skills.cygnixlabs.com/pricing.html#agencies): $299 one-time. Four white-label SEO + AEO audits for four client sites ($74.75 each), one invoice.
+- [Monitor](https://skills.cygnixlabs.com/pricing.html#plans): $29/month. Monthly SEO + AEO audit, indexing and redirect checks, report by email.
+- [Growth](https://skills.cygnixlabs.com/pricing.html#plans): $59/month. Monitor plus a monthly prioritised fix plan, content decay and cannibalization checks, 2 briefs a month.
+- [Agency](https://skills.cygnixlabs.com/pricing.html#plans): $99/month. 5 client sites with white-label reports and all Monitor + Growth checks.
+- [Quick Audit](https://skills.cygnixlabs.com/pricing.html#oneoff): $79 one-time. Key pages of one site: indexing, meta, schema, AI readiness and a fix list.
+- [Full Audit](https://skills.cygnixlabs.com/pricing.html#oneoff): $199 one-time. Whole-site SEO + AEO audit with redirects, internal links, backlinks and content decay.
+- [Fix Sprint](https://skills.cygnixlabs.com/pricing.html#oneoff): $299 one-time. We fix the top issues from your audit, recheck and resubmit the pages to Google.
 
 ## Problems we solve (plain-language guides)
 
