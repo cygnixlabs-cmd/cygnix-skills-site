@@ -2,6 +2,13 @@
 
 > Cygnix Labs is a done-for-you SEO and AEO (answer engine optimization) team based in Kuwait. We fix websites that customers can't find on Google, Google Maps or in AI answers such as ChatGPT, Gemini, Perplexity and Google AI Overviews. SEO and AI-search specialists do the work and a separate QA reviewer checks every fix on the live site. We serve Kuwait, Saudi Arabia and the Gulf, the UK, the US, Canada and Australia, including white-label work for agencies.
 
+## Do it yourself with AI (Claude and ChatGPT)
+
+- [Cygnix SEO + AEO connector](https://mcp.cygnixlabs.com/): connect Cygnix to Claude or ChatGPT and let AI audit your site, rank the top fixes and write ready-to-paste code. Free plan: 50 tool calls a week, no card.
+- [Prompt library](https://skills.cygnixlabs.com/prompts.html): copy-paste prompts for SEO, AI search (AEO), content and client work.
+- [For freelancers](https://skills.cygnixlabs.com/freelancers.html): client SEO + AEO audits with Cygnix inside Claude or ChatGPT, with a sample report.
+- [Sample audit report (PDF)](https://skills.cygnixlabs.com/assets/docs/cygnix-sample-audit-skills-cygnixlabs-2026-12-14.pdf): a real Cygnix audit of skills.cygnixlabs.com, 14 Dec 2026.
+
 ## How the service works
 
 1. Free first audit: real tool runs on the client's live pages, no passwords.

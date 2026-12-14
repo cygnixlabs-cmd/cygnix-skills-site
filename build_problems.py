@@ -48,7 +48,7 @@ def _header(active):
     cur = ' aria-current="page"'
     a = lambda href, label: '<a href="' + href + '"' + (cur if active == href else '') + '>' + label + '</a>'
     return (_ptpl[_body_start:_ptpl.index('<header class="nav">')] +
-            f'<header class="nav"><div class="wrap">\n {_logo}\n <nav aria-label="Main">{a("./", "Home")}{a("problems.html", "Problems we solve")}{a("./#process", "Process")}{a("./#tools", "Tools")}{a("pricing.html", "Pricing")}<a href="#contact">Contact</a></nav>\n'
+            f'<header class="nav"><div class="wrap">\n {_logo}\n <nav aria-label="Main">{a("./", "Home")}{a("problems.html", "Problems we solve")}{a("prompts.html", "Prompts")}{a("freelancers.html", "Freelancers")}{a("./#tools", "Tools")}{a("pricing.html", "Pricing")}<a href="#contact">Contact</a></nav>\n'
             f' <a class="mlink" href="problems.html">Problems</a>\n <a class="btn btn-p btn-sm" href="#contact" data-package="{FREE}">Free audit</a>\n</div></header>\n')
 
 def _contact(topic):
