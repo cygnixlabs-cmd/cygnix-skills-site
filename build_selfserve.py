@@ -91,7 +91,8 @@ main_p = '''<section class="phero" id="top" aria-label="Prompt library"><div cla
 </div></div></section>
 <section id="library"><div class="wrap"><div class="wrapn">
 %s
-<p class="muted-note" style="color:var(--muted);text-align:center;margin-top:28px">First time? Connect Cygnix in <a href="https://mcp.cygnixlabs.com/setup/claude?utm_source=skills&amp;utm_medium=site&amp;utm_content=prompts_claude">Claude</a> or <a href="https://mcp.cygnixlabs.com/setup/chatgpt?utm_source=skills&amp;utm_medium=site&amp;utm_content=prompts_chatgpt">ChatGPT</a>, then come back and copy a prompt.</p>
+<h3 style="text-align:center;margin:36px 0 6px">New to Cygnix?</h3>
+<p class="muted-note" style="color:var(--muted);text-align:center;margin-top:0">Connect Cygnix in <a href="https://mcp.cygnixlabs.com/setup/claude?utm_source=skills&amp;utm_medium=site&amp;utm_content=prompts_claude">Claude</a> or <a href="https://mcp.cygnixlabs.com/setup/chatgpt?utm_source=skills&amp;utm_medium=site&amp;utm_content=prompts_chatgpt">ChatGPT</a>, then come back and copy a prompt.</p>
 </div></div></section>
 %s''' % (n, START.replace('CONTENT', 'prompts_hero'), "\n".join(parts), COPYJS)
 ld_p = [{"@type": "ItemList", "@id": SITE + "/prompts.html#list", "name": "Cygnix prompt library", "numberOfItems": n,
