@@ -57,7 +57,7 @@ pro = {"@type": "ProfessionalService", "@id": SITE + "/#business", "name": "Cygn
            ("Foundation", "One site, one location: business facts, indexing, broken links and redirects, monthly Fix Queue work, AI-answer check, monthly report."),
            ("Growth", "Several locations or a small store: more monthly fixes, page improvements, monthly AI-answer checks, weekly updates."),
            ("Authority", "Multi-location or large catalogues: largest fix allowance, competitor AI-answer tracking, authority work, monthly review call.")]]}}
-website = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Cygnix Labs", "publisher": {"@id": SITE + "/#org"}}
+website = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Cygnix Labs", "publisher": {"@id": SITE + "/#org"}, "dateModified": "2026-12-15"}
 # ---- packages: single source for pricing JSON-LD, llms.txt and the contact form options ----
 # Payment copy lives here so it is easy to swap when a payment method (PayPal, Wise, bank) is chosen.
 BOOK = "Book this package"
