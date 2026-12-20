@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 var CONTACT_EMAIL='sales@cygnixlabs.com';
-/* Form backend: Formgong (free). The existing account/key was created with the old info@ address, so submissions still arrive there until the owner changes Formgong delivery to sales@. Paste the public fk_ access key below.
+/* Form backend: Formgong (free). The existing account/key was created with info@cygnixlabs.com, so submissions still arrive there until the owner changes Formgong delivery to sales@. Paste the public fk_ access key below.
    While it is empty, the forms open the visitor's email app with the message addressed to sales@ (no backend needed). */
 var FORM_KEY='fk_GzPB9Nzex3utDEBEsiDevwgv';
 var FORM_ENDPOINT='https://formgong.com/submit';
